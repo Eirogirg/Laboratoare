@@ -1,0 +1,42 @@
+body {
+    background-color: #f4f6fa;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    color: #2c3e83;
+    border-bottom: 3px solid #2c3e83;
+}
+
+a {
+    color: #2c3e83;
+}
+
+table {
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #b8bfd4;
+    padding: 8px 12px;
+}
+
+th {
+    background-color: #b057e7;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #e8ecf7;
+}
+
+button {
+    background-color: #3f5bd1;
+    color: white;
+    border-radius: 4px;
+}
+
+button:hover {
+    background-color: #e67e22;
+}
