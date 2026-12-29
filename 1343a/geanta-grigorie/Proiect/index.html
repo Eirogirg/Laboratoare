@@ -19,8 +19,8 @@ V = L mod 4 = 2 => Varianta V2
     > 90%
     > aliniat la dreapta
 > Campul numeric (D): an : intreg intre 1900 si anul curent
-
 -->
+
 <!DOCTYPE html>
 <head>
     <title>Pagina principala</title>
@@ -28,24 +28,31 @@ V = L mod 4 = 2 => Varianta V2
 </head>
 
 <body>
-    <nav>
-        <ul>
-            <a href="index.html">Pagina principala</a> | 
-            <a href="pagina1.html">Pagina 1</a> | 
-            <a href="pagina1.html">Pagina 2</a> | 
-            <a href="pagina3.html">Pagina 3</a> | 
-        </ul>
-    </nav>
-    <div>
+    <div id="antet">
         <h1>Pagina principală</h1>
         <p>Bună ziua! Acesta este proiectul meu final!</p>
-        <img src="resurse/logo_fsa.png" alt="logo_fsa" class="logo">
+        <img src="resurse/logo_fsa.png" alt="logo_fsa" id="logo">
     </div>
     
+    <nav>
+        <a href="index.html">Pagina principala</a> | 
+        <a href="pagina1.html">Pagina 1</a> | 
+        <a href="pagina1.html">Pagina 2</a> | 
+        <a href="pagina3.html">Pagina 3</a> | 
+    </nav>
+
     <div id="main">
-        <!--Aici pun imaginea animata-->
+
 
         <p>Site-uri de interes:</p>
+        <ol>
+            <li><a href="https://openlogicproject.org/" target="_blank">The Open Logic Project</a></li>
+            <li><a href="https://ocw.mit.edu/" target="_blank">MIT OpenCourseWare</a></li>
+            <li><a href="https://arxiv.org/" target="_blank">Arxiv</a></li>
+        </ol>
+        
+        <img id="animatie" src="resurse/frame_1.png" alt="animatie">
+        <script src="js/scripturi.js"></script>
     </div>
     
     <footer>Copyright FSA grupa 1314a 2026-2027 - Geantă Grigorie</footer>
