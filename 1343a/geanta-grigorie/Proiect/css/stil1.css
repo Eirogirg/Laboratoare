@@ -1,3 +1,11 @@
+/*Toate paginile*/
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    padding: 0;         
+}
+
 /*Pagina principala*/
 #logo {
     position: fixed;
@@ -9,4 +17,23 @@
 
 #animatie {
     width: 20%;
+}
+
+/*Pagina 1*/
+.coloane {
+    display: flex;
+    gap: 20px;
+}
+
+#text {
+    flex: 2;
+}
+
+#imagini {
+    flex: 1;
+}
+
+#imagini img {
+    width: 100%;
+    height: auto;
 }
